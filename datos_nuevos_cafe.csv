@@ -1,0 +1,11 @@
+,country_of_origin,number_of_bags,variety,processing_method,moisture,category_one_defects,color,category_two_defects,altitude_mean_meters,bag_weight_kg
+Colombia lavado,Colombia,40.0,Caturra,Washed / Wet,0.11,0.0,Green,2.0,1800.0,70.0
+Colombia natural,Colombia,25.0,Caturra,Natural / Dry,0.105,1.0,Green,4.0,1750.0,70.0
+Etiopía alta,Ethiopia,250.0,Other,Washed / Wet,0.1,0.0,Green,1.0,2000.0,60.0
+Kenia,Kenya,150.0,Other,Washed / Wet,0.115,0.0,Bluish-Green,2.0,1700.0,60.0
+Guatemala,Guatemala,275.0,Bourbon,Washed / Wet,0.12,0.0,Green,3.0,1500.0,69.0
+Brasil natural,Brazil,300.0,Catuai,Natural / Dry,0.11,2.0,Green,8.0,900.0,60.0
+Honduras,Honduras,180.0,Caturra,Washed / Wet,0.125,1.0,Green,10.0,1200.0,69.0
+Nicaragua defectos,Nicaragua,90.0,Caturra,Semi-washed / Semi-pulped,0.13,3.0,Green,18.0,1000.0,60.0
+México incompleto,Mexico,120.0,,,,0.0,,5.0,,69.0
+Costa Rica honey,Costa Rica,60.0,Typica,Pulped natural / honey,0.108,0.0,Green,2.0,1600.0,69.0

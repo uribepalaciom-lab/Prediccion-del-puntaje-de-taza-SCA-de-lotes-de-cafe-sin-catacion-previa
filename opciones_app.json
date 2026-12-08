@@ -1,0 +1,117 @@
+{
+  "columnas": [
+    "country_of_origin",
+    "number_of_bags",
+    "variety",
+    "processing_method",
+    "moisture",
+    "category_one_defects",
+    "color",
+    "category_two_defects",
+    "altitude_mean_meters",
+    "bag_weight_kg"
+  ],
+  "categorias": {
+    "country_of_origin": [
+      "Brazil",
+      "Burundi",
+      "China",
+      "Colombia",
+      "Costa Rica",
+      "Ecuador",
+      "El Salvador",
+      "Ethiopia",
+      "Guatemala",
+      "Haiti",
+      "Honduras",
+      "India",
+      "Indonesia",
+      "Japan",
+      "Kenya",
+      "Laos",
+      "Malawi",
+      "Mauritius",
+      "Mexico",
+      "Myanmar",
+      "Nicaragua",
+      "Panama",
+      "Papua New Guinea",
+      "Peru",
+      "Philippines",
+      "Rwanda",
+      "Taiwan",
+      "Tanzania, United Republic Of",
+      "Thailand",
+      "Uganda",
+      "United States",
+      "United States (Hawaii)",
+      "United States (Puerto Rico)",
+      "Vietnam",
+      "Zambia"
+    ],
+    "variety": [
+      "Arusha",
+      "Bourbon",
+      "Catimor",
+      "Catuai",
+      "Caturra",
+      "Ethiopian Yirgacheffe",
+      "Gesha",
+      "Hawaiian Kona",
+      "Java",
+      "Mandheling",
+      "Mundo Novo",
+      "Other",
+      "Pacamara",
+      "Pacas",
+      "Peaberry",
+      "Ruiru 11",
+      "SL14",
+      "SL28",
+      "SL34",
+      "Sulawesi",
+      "Typica",
+      "Yellow Bourbon"
+    ],
+    "processing_method": [
+      "Natural / Dry",
+      "Other",
+      "Pulped natural / honey",
+      "Semi-washed / Semi-pulped",
+      "Washed / Wet"
+    ],
+    "color": [
+      "Blue-Green",
+      "Bluish-Green",
+      "Green"
+    ]
+  },
+  "rangos": {
+    "number_of_bags": [
+      1,
+      5000
+    ],
+    "moisture": [
+      0.01,
+      0.2
+    ],
+    "category_one_defects": [
+      0,
+      100
+    ],
+    "category_two_defects": [
+      0,
+      100
+    ],
+    "altitude_mean_meters": [
+      50,
+      3000
+    ],
+    "bag_weight_kg": [
+      0.5,
+      100
+    ]
+  },
+  "mae_test": 1.5528312945766074,
+  "media_train": 82.161047008547
+}

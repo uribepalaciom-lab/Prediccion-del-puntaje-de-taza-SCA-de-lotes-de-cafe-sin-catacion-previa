@@ -1,0 +1,1 @@
+# Prediccion-del-puntaje-de-taza-SCA-de-lotes-de-cafe-sin-catacion-previa
